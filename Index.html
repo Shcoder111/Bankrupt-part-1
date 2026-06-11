@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bankrupt</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: aliceblue;
+            text-align: center;
+            padding: 30px;
+        }
+    
+        h3 {
+            color: navy;
+        }
+    
+        input {
+            padding: 8px;
+            margin: 5px;
+            border: 2px solid navy;
+            border-radius: 6px;
+            width: 220px;
+        }
+    
+        button {
+            background: navy;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <H3 id="transactionAmount">Please enter transaction amount (in $)</H3><input type="text" id="money" placeholder="$20" min="0.2" max="500" required><br><br>
+    <H3 id="purposetransaction">Purpose of transaction</H3><input type="text" id="name" placeholder="For my Grandma's medicines"  required><br><br>
+    <label for="paymentWay">Continue transaction with :</label>
+   <select id="paymentWay" required>
+    <option value="Empty">-</option>
+    <option value="Google Pay">Google Pay</option>
+    <option value="PayPal">PayPal</option>
+    <option value="Cred">Cred</option>
+    <option value="Internet banking">Internet banking</option>
+    <option value="PNB Card">PNB Card</option>
+    <option value="ICICI Card">ICICI Card</option>
+   </select>
+   <br>
+   <br>
+   <button type="submit">Start transaction now !</button>
+</body>
+</html>
